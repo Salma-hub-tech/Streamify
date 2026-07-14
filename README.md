@@ -1,6 +1,6 @@
 # 🎬 Streamfy API
 
-A modern **RESTful Web API** for a Netflix-like streaming platform built with **ASP.NET Core 9**, following **Clean Architecture**, **CQRS**, and **Domain-Driven Design (DDD)** principles.
+A modern **RESTful Web API** for a Netflix-like streaming platform built with **ASP.NET Core 8**, following **Clean Architecture**, **CQRS**, and **Domain-Driven Design (DDD)** principles.
 
 The API provides secure authentication, subscription management, content management, payment processing with **Paymob**, and a scalable architecture suitable for real-world production applications.
 
