@@ -120,7 +120,7 @@ Streamfy.Infrastructure
 
 # 🛠️ Technologies Used
 
-* ASP.NET Core 9
+* ASP.NET Core 8
 * C#
 * Entity Framework Core
 * SQL Server
@@ -133,7 +133,7 @@ Streamfy.Infrastructure
 * CQRS Pattern
 * Domain-Driven Design (DDD)
 * Paymob Payment Gateway
-* Swagger / OpenAPI
+* Swagger 
 * Postman
 
 ---
