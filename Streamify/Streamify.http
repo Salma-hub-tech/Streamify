@@ -1,0 +1,6 @@
+@Streamify_HostAddress = http://localhost:5062
+
+GET {{Streamify_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
