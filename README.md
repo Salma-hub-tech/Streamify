@@ -145,7 +145,6 @@ Streamfy.Infrastructure
 * Microsoft.AspNetCore.Identity
 * Microsoft.EntityFrameworkCore.SqlServer
 * Microsoft.EntityFrameworkCore.Tools
-* Swashbuckle.AspNetCore
 
 ---
 
